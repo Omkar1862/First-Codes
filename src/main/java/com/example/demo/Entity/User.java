@@ -12,7 +12,4 @@ public class User {
     }
     public void setName(String name) {}
 
-    public int getId() {
-        return id;
-    }
 }
